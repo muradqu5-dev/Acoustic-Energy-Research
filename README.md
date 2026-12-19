@@ -1,6 +1,18 @@
-# Acoustic Energy Research: paper and reproducible analysis
+# Capacitor Storage and Intermittent Input in Acoustic Energy Harvesting
 
-**[Read the paper](Acoustic_Energy_Research.pdf).** This is the complete paper. The `code/` folder is for readers who want to inspect or rerun the calculations.
+**Murad Guliyev** · LANDAU School, Baku, Azerbaijan
+
+[Read the paper (PDF)](Acoustic_Energy_Research.pdf) · [Zenodo preprint and citation](https://doi.org/10.5281/zenodo.25420196) · [Reproduce the calculations](#reproduce-the-calculations)
+
+## Abstract
+
+How often can a sensor take a reading when it runs on energy harvested from sound? This computational study examines how capacitor leakage, operating voltage and the timing of energy input affect both the number of readings and the longest wait between them. I used Python to compare charging models against a published experimental charging curve and simulate sensor operation under steady and intermittent power.
+
+With constant input power, lowering the upper storage threshold from 3.3 V to 2.8 V increased the simulated rate from 15 to 24 sensing tasks per hour. At the same 2.8 V threshold, delivering the same energy in bursts on a 20-minute cycle increased the rate to 33 tasks per hour, but the longest gap reached **12 minutes 40 seconds**. A higher hourly count can therefore hide long gaps in coverage.
+
+## Citation
+
+Guliyev, M. (2026). *Capacitor Storage and Intermittent Input in Acoustic Energy Harvesting* (v1) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25420196](https://doi.org/10.5281/zenodo.25420196)
 
 ## What is included
 
@@ -50,8 +62,6 @@ For a quick check of the supplied reference results and model:
 This is a computational study, not a demonstrated acoustic sensor. Scenario inputs are assumptions unless explicitly identified as published values. One digitized experimental trace is used; simulated outputs are separate from those readings. The 80-120 microfarad capacitance range and leakage sweeps are deterministic assumptions, not measured distributions. Voltage-source cases calibrate source resistance separately to match delivered electrical energy, not incident acoustic energy. See the paper for the full limitations and references.
 
 The source figure's attribution and CC BY provenance are retained in `code/source_data/README.md`; digitization coordinates, tolerance and the image hash are in `code/extended_results/digitization_metadata.json`.
-
-Public repository: [Acoustic Energy Research](https://github.com/muradqu5-dev/Acoustic-energy-study). No DOI has been assigned.
 
 ## License
 
